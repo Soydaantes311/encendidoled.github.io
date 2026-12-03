@@ -27,11 +27,11 @@
 
   <h1>Control de mi LED 💡</h1>
 
-  <button class="off" onclick="controlLED(true)">
+  <button class="off" onclick="controlLED(false)">
     Apagar
   </button>
 
-  <button class="on" onclick="controlLED(false)">
+  <button class="on" onclick="controlLED(true)">
     Enciende
   </button>
 
@@ -54,7 +54,7 @@
         if (!respuesta.ok) throw new Error("Error");
 
         document.getElementById("estado").textContent =
-          estado ? "LED Apagado" : "LED Prendido";
+          estado ? "LED Prendido" : "LED Apagado";
 
       } catch (error) {
         document.getElementById("estado").textContent =
